@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products – QuickMart</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🛒</span>
+      <span class="brand-name">QuickMart</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>All Products</h1>
+    <p>Browse our collection of fresh, quality items</p>
+  </div>
+
+  <section class="products-page section">
+    <!-- Sidebar Filters -->
+    <aside class="sidebar">
+      <h3>Filter</h3>
+      <div class="filter-group">
+        <label>Category</label>
+        <select id="cat-filter" onchange="filterProducts()">
+          <option value="all">All Categories</option>
+          <option value="groceries">Groceries</option>
+          <option value="electronics">Electronics</option>
+          <option value="clothing">Clothing</option>
+          <option value="home">Home & Kitchen</option>
+          <option value="beauty">Beauty</option>
+          <option value="sports">Sports</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Price Range</label>
+        <input type="range" id="price-range" min="0" max="5000" value="5000" oninput="updatePrice(this.value)"/>
+        <span>Up to ₹<span id="price-display">5000</span></span>
+      </div>
+      <div class="filter-group">
+        <label>Sort By</label>
+        <select id="sort-filter" onchange="filterProducts()">
+          <option value="default">Default</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+      <button class="btn-primary" onclick="resetFilters()">Reset Filters</button>
+    </aside>
+
+    <!-- Products Grid -->
+    <div class="products-main">
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search-input" placeholder="Search products..." oninput="filterProducts()"/>
+      </div>
+      <p class="result-count" id="result-count">Showing all products</p>
+      <div class="product-grid" id="all-products-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2025 QuickMart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

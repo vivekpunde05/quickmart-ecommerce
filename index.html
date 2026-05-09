@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuickMart – Fresh Deals Daily</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🛒</span>
+      <span class="brand-name">QuickMart</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">Fresh Deals Every Day</span>
+      <h1>Shop Smart.<br/><em>Live Better.</em></h1>
+      <p>Discover thousands of products at unbeatable prices. From groceries to gadgets — all in one place.</p>
+      <div class="hero-btns">
+        <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn-outline">Contact Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>500+</strong><span>Products</span></div>
+        <div class="stat"><strong>10K+</strong><span>Customers</span></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-blob"></div>
+      <div class="floating-card card1"><i class="fas fa-apple-alt"></i> Fresh Fruits</div>
+      <div class="floating-card card2"><i class="fas fa-bolt"></i> Electronics</div>
+      <div class="floating-card card3"><i class="fas fa-tag"></i> 30% OFF</div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section categories">
+    <h2 class="section-title">Browse <span>Categories</span></h2>
+    <div class="cat-grid">
+      <a href="products.html?cat=groceries" class="cat-card" style="--cat-color:#e8f5e9">
+        <span class="cat-icon">🥦</span>
+        <span>Groceries</span>
+      </a>
+      <a href="products.html?cat=electronics" class="cat-card" style="--cat-color:#e3f2fd">
+        <span class="cat-icon">📱</span>
+        <span>Electronics</span>
+      </a>
+      <a href="products.html?cat=clothing" class="cat-card" style="--cat-color:#fce4ec">
+        <span class="cat-icon">👗</span>
+        <span>Clothing</span>
+      </a>
+      <a href="products.html?cat=home" class="cat-card" style="--cat-color:#fff8e1">
+        <span class="cat-icon">🏠</span>
+        <span>Home & Kitchen</span>
+      </a>
+      <a href="products.html?cat=beauty" class="cat-card" style="--cat-color:#f3e5f5">
+        <span class="cat-icon">💄</span>
+        <span>Beauty</span>
+      </a>
+      <a href="products.html?cat=sports" class="cat-card" style="--cat-color:#e0f7fa">
+        <span class="cat-icon">⚽</span>
+        <span>Sports</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section featured">
+    <h2 class="section-title">Featured <span>Products</span></h2>
+    <div class="product-grid" id="featured-grid"></div>
+    <div class="center-btn">
+      <a href="products.html" class="btn-primary">View All Products <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="promo-banner">
+    <div class="promo-text">
+      <h2>Grab the Deal of the Day!</h2>
+      <p>Limited time offer — up to 40% off on selected items. Don't miss out!</p>
+      <a href="products.html" class="btn-white">Shop the Sale</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>🛒 QuickMart</h3>
+        <p>Your one-stop destination for all your daily needs at the best prices.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> MG Road, Karad, Maharashtra</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-envelope"></i> hello@quickmart.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 QuickMart. All rights reserved. | Built with HTML, CSS, JS & PHP</p>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – QuickMart</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🛒</span>
+      <span class="brand-name">QuickMart</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you</p>
+  </div>
+
+  <section class="contact-page section">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>Have a question or feedback? Fill out the form and we'll get back to you within 24 hours.</p>
+
+      <div class="info-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <strong>Address</strong>
+          <p>MG Road, Karad, Maharashtra – 415110</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-phone"></i>
+        <div>
+          <strong>Phone</strong>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <strong>Email</strong>
+          <p>hello@quickmart.in</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-clock"></i>
+        <div>
+          <strong>Working Hours</strong>
+          <p>Mon – Sat: 9 AM – 8 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-box">
+      <h2>Send a Message</h2>
+      <div id="form-success" class="success-msg" style="display:none">
+        ✅ Message sent successfully! We'll reply soon.
+      </div>
+      <div id="form-error" class="error-msg" style="display:none">
+        ❌ Something went wrong. Please try again.
+      </div>
+
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" id="name" placeholder="Your full name"/>
+        <span class="field-error" id="name-err"></span>
+      </div>
+      <div class="form-group">
+        <label>Email Address *</label>
+        <input type="email" id="email" placeholder="your@email.com"/>
+        <span class="field-error" id="email-err"></span>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX"/>
+      </div>
+      <div class="form-group">
+        <label>Subject *</label>
+        <select id="subject">
+          <option value="">Select a subject</option>
+          <option value="order">Order Inquiry</option>
+          <option value="return">Return / Refund</option>
+          <option value="feedback">Feedback</option>
+          <option value="other">Other</option>
+        </select>
+        <span class="field-error" id="subject-err"></span>
+      </div>
+      <div class="form-group">
+        <label>Message *</label>
+        <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+        <span class="field-error" id="message-err"></span>
+      </div>
+      <button class="btn-primary" onclick="submitForm()">
+        Send Message <i class="fas fa-paper-plane"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- Map placeholder -->
+  <div class="map-section">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30585.3!2d74.1842!3d17.2905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc18180abe1bb5b%3A0xd57dedf17e99ab3b!2sKarad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1"
+      width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>🛒 QuickMart</h3>
+        <p>Your one-stop destination for all your daily needs at the best prices.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fas fa-map-marker-alt"></i> MG Road, Karad, Maharashtra</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-envelope"></i> hello@quickmart.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 QuickMart. All rights reserved. | Built with HTML, CSS, JS & PHP</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
